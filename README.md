@@ -7,6 +7,7 @@ Młodszy Administrator IT ukierunkowany na **automatyzację**, **bezpieczeństwo
 
 ### 🚀 Aktualne projekty:
 * 🔍 **HIBP Domain Breach Auditor** – Automatyczne skanowanie adresów firmowych w bazach wycieków.
+* 🔍 **TysCore - LMS ** – System E-learningowy B2B
 
 
 📫 **Kontakt:** [piotr.tyszko0@gmail.com]
